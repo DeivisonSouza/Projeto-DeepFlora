@@ -30,7 +30,7 @@ class: title-slide, center, middle
 background-image: url(fig/LMFTCA.png), url(fig/ufpa.png), url(fig/PPGBC.png), url(fig/PPGCTIF.PNG), url(fig/deepflora.png), url(fig/title.jpg)
 background-position: 90% 5%, 10% 5%, 10% 90%, 90% 90%, 50% 25%
 background-size: 130px, 110px, 150px, 130px, 500px, cover
-
+     
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(
   fig.showtext = TRUE,
