@@ -1,6 +1,6 @@
 ---
 title: "Projeto DeepFlora: Inteligência Artificial para Reconhecer Árvores da Amazônia"
-#title: "Image classification with Convolutional Neural Networks (CNNs): Applications in Plant Species Recognition"
+#title: "Projeto DeepFlora: Inteligência Artificial para Reconhecer Árvores da Amazônia"
 subtitle: "Técnicas, Aplicações"
 author: "Prof. Dr. Deivison Venicio Souza"
 institute: "Universidade Federal do Pará (UFPA)"
@@ -123,8 +123,6 @@ background-size: 600px, cover
 
 [3 - Motivação](#mot)
 
-[4 - Sistemas Automáticos: Quais possibilidades?](#sist)
-
 [4 - Áreas de Coleta](#ac)
 
 [5 - Variáveis coletadas](#ac)
@@ -132,8 +130,6 @@ background-size: 600px, cover
 [6 - Imagens de Partes da Planta](#img)
 
 [7 - Identificação de Espécies](#ide)
-
-[8 - Rotulação de imagens](#rot)
 
 [9 - Amazon Bark Dataset](#abd)
 
