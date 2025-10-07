@@ -13,7 +13,7 @@ knitr::opts_chunk$set(
   comment = "#>"
 )
 library(magrittr)
-repo <- "CNN-Species-Recognition"
+repo <- "Projeto-DeepFlora"
 ```
 
 <!-- Emprestei a função list_github_files() da Curso-R. (https://github.com/curso-r). A ideia desse readme emprestei da Curso-R. Achei excelente!-->
@@ -49,7 +49,7 @@ list_github_files <- function(repo, dir = NULL, ext = NULL) {
 ```
 
 # Olá, seja bem vindo(a)! :deciduous_tree: :smiley: :grin: :deciduous_tree:
-:calendar: **08 de Setembro de 2025**
+:calendar: **09 de Outubro de 2025**
 
 :alarm_clock: **15h30min - 17h00min**
 
@@ -71,11 +71,11 @@ list_github_files <- function(repo, dir = NULL, ext = NULL) {
 
 # Descrição
 
-Este repositório guarda os arquivos (.Rmd, .R, .html) usados na palestra intitulada **"Classificação de Imagens com Redes Neurais Convolucionais (RNCs): Aplicações no Reconhecimento de Espécies de Plantas"** ministrada pelo **Prof. Dr. Deivison Venicio Souza** para discentes de graduação em Engenharia Florestal e do Programa de Pós-Graduação em Engenharia Florestal da Universidade Federal do Paraná (UFPR) a convite da **Profa. Ana Paula Dalla Corte**.
+Este repositório guarda os arquivos (.Rmd, .R, .html) usados na apresentação intitulada **"Projeto DeepFlora: Inteligência Artificial para Reconhecer Árvores da Amazônia"** ministrada pelo **Prof. Dr. Deivison Venicio Souza**.
 
 # Slide da palestra
 
-O slide da palestra síncrona intitulada **"Classificação de Imagens com Redes Neurais Convolucionais (RNCs): Aplicações no Reconhecimento de Espécies de Plantas"** está disponível a seguir.
+O slide da palestra síncrona intitulada **"Projeto DeepFlora: Inteligência Artificial para Reconhecer Árvores da Amazônia"** está disponível a seguir.
 
 ```{r, echo = FALSE}
 knitr::kable(

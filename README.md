@@ -9,7 +9,7 @@
 
 # Olá, seja bem vindo(a)! :deciduous_tree: :smiley: :grin: :deciduous_tree:
 
-:calendar: **08 de Setembro de 2025**
+:calendar: **09 de Outubro de 2025**
 
 :alarm_clock: **15h30min - 17h00min**
 
@@ -33,23 +33,20 @@
 
 # Descrição
 
-Este repositório guarda os arquivos (.Rmd, .R, .html) usados na palestra
-intitulada **“Classificação de Imagens com Redes Neurais Convolucionais
-(RNCs): Aplicações no Reconhecimento de Espécies de Plantas”**
-ministrada pelo **Prof. Dr. Deivison Venicio Souza** para discentes de
-graduação em Engenharia Florestal e do Programa de Pós-Graduação em
-Engenharia Florestal da Universidade Federal do Paraná (UFPR) a convite
-da **Profa. Ana Paula Dalla Corte**.
+Este repositório guarda os arquivos (.Rmd, .R, .html) usados na
+apresentação intitulada **“Projeto DeepFlora: Inteligência Artificial
+para Reconhecer Árvores da Amazônia”** ministrada pelo
+**Prof. Dr. Deivison Venicio Souza**.
 
 # Slide da palestra
 
-O slide da palestra síncrona intitulada **“Classificação de Imagens com
-Redes Neurais Convolucionais (RNCs): Aplicações no Reconhecimento de
-Espécies de Plantas”** está disponível a seguir.
+O slide da palestra síncrona intitulada **“Projeto DeepFlora:
+Inteligência Artificial para Reconhecer Árvores da Amazônia”** está
+disponível a seguir.
 
 | Slide | Link |
 |:---|:---|
-| Slides/01-CNN-Flora.html | <https://deivisonsouza.github.io/CNN-Species-Recognition/Slides/01-CNN-Flora.html> |
+| Slides/01-DeepFlora.html | <https://deivisonsouza.github.io/Projeto-DeepFlora/Slides/01-DeepFlora.html> |
 
 # Facilitador :deciduous_tree:
 
