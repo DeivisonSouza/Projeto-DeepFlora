@@ -107,9 +107,9 @@ background-size: 100px, cover
 
 ---
 layout: true
-background-image: url(fig/deepflora.png), url(fig/cont.png)
-background-position: 95% 50%
-background-size: 600px, cover
+background-image: url(fig/deepflora.png), url(fig/LMFTCA.png), url(fig/cont.png)
+background-position: 95% 80%, 80% 20%
+background-size: 600px, 300px, cover
 ---
 ## 📙 Conteúdo
 <br>
