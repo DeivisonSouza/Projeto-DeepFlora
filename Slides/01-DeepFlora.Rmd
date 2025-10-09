@@ -1,6 +1,6 @@
 ---
-title: "Projeto DeepFlora: Inteligência Artificial para Reconhecer Árvores da Amazônia"
-#title: "Projeto DeepFlora: Inteligência Artificial para Reconhecer Árvores da Amazônia"
+title: "Projeto DeepFlora - Inteligência Artificial para Reconhecer Espécies Madeireiras da Amazônia Brasileira"
+#title: "Artificial Intelligence for Recognising Timber Species in the Brazilian Amazon"
 subtitle: "Técnicas, Aplicações"
 author: "Prof. Dr. Deivison Venicio Souza"
 institute: "Universidade Federal do Pará (UFPA)"
@@ -85,7 +85,7 @@ use_clipboard()
 
 <br><br><br>
 
-## Projeto DeepFlora: Inteligência Artificial para Reconhecer Árvores da Amazônia
+## DeepFlora - Inteligência Artificial para Reconhecer Espécies Madeireiras da Amazônia Brasileira
 
 <br>
 
@@ -149,8 +149,8 @@ background-image: url(fig/deepflora.png), url(fig/sec.png)
 background-position: 99% 90%
 background-size: 350px, cover
 
-## .font90[**Projeto DeepFlora: <br> Inteligência Artificial para Reconhecer <br> Árvores da Amazônia**]
-### *(DeepFlora: Artificial Intelligence to Recognize Amazonian Trees)*
+## .font80[**DeepFlora: <br> Inteligência Artificial para Reconhecer <br> Espécies Madeireiras da Amazônia Brasileira**]
+### *(DeepFlora: Artificial Intelligence for Recognising <br> Timber Species in the Brazilian Amazon)*
 
 ---
 layout: true
